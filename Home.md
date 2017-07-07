@@ -1,8 +1,8 @@
 Welcome to the sqlighter wiki!
-= Project Goals =
+# Project Goals 
 Create simple to use ORM interface to SQLite for deployment into iOS and Android.
-= ToDo list =
-= Wish list =
+# ToDo list 
+# Wish list 
 * Create chain-able (dot notation) API to make a whole query via one expression.
 * JPA compatible annotations
 * JDBC driver or wrapper to existing one
